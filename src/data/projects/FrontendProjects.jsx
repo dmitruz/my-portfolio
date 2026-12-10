@@ -3,6 +3,7 @@ import react2 from "../../images/react1.png";
 import project2 from "../../images/react2.png";
 import project3 from "../../images/react3.png";
 import project4 from "../../images/admin-dashboard.png";
+import project5 from "../../images/react5.png";
 
 
 
@@ -36,5 +37,12 @@ export const reactProjects = [
         image: project4,
         link: "https://dmitruz.github.io/attendance-management/login",
         code: "https://github.com/dmitruz/attendance-management"
+    },
+    {
+        title: "Agronode (Team Project)",
+        description: "Agronode is a multilingual SaaS platform designed for EU beekeepers, developed collaboratively under Melnira.",
+        image: project5,
+        link: "https://agronode-test-pv5g.onrender.com/app?lang=en",
+        code: "https://github.com/melnira/agronode"
     },
 ];
