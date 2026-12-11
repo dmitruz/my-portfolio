@@ -4,6 +4,7 @@ import project2 from "../../images/react2.png";
 import project3 from "../../images/react3.png";
 import project4 from "../../images/admin-dashboard.png";
 import project5 from "../../images/react5.png";
+import project6 from "../../images/project6.png";
 
 
 
@@ -44,5 +45,12 @@ export const reactProjects = [
         image: project5,
         link: "https://agronode-test-pv5g.onrender.com/app?lang=en",
         code: "https://github.com/melnira/agronode"
+    },
+    {
+        title: "Private Dental Practice",
+        description: "A service catalogue with price lists, real Google reviews, a photo gallery, contacts, and an online appointment request form that notifies the doctor in Telegram the moment a patient submits it.",
+        image: project6,
+        link: "https://vashstomatolog.km.ua/",
+        code: "https://github.com/dmitruz/dantist"
     },
 ];
