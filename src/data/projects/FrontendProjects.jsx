@@ -12,15 +12,15 @@ import project6 from "../../images/project6.png";
 export const reactProjects = [
 
     {
-        title: "Realestate agency",
-        description: "Real estate Agency. Provide sorting and searching functionaliry for chosing flats for rent/buy (React, Typescript, Redux-Toolkit, CSS)",
+        title: "Real Estate Agency",
+        description: "Real estate Agency. Provide sorting and searching functionality for choosing flats for rent/buy (React, Typescript, Redux-Toolkit, CSS)",
         image: project3,
         link: "https://dmitruz.github.io/sweet-home/",
         code: "https://github.com/dmitruz/sweet-home"
     },
     {
         title: "Lose Weight APP",
-        description: "Calculation of daily calories intake. Adjusting height, weight, age, blod type. (React, Redux-Toolkit, Node.js)",
+        description: "Calculation of daily calories intake. Adjusting height, weight, age, blood type. (React, Redux-Toolkit, Node.js)",
         image: react2,
         link: "https://weightloss-webhive.netlify.app/",
         code: "https://github.com/dmitruz/lose-weight-app"

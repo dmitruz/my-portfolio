@@ -45,19 +45,13 @@ section {
     padding: 2rem 9%;
     background: var(--bg-color);
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-end;
     align-items: center;
     z-index: 100;
 }
 
 .header.sticky {
     border-bottom: .1rem solid rgba(0, 0, 0, .2);
-}
-
-.logo {
-    font-size: 2.5rem;
-    color: var(--text-color);
-    font-weight: 600;
 }
 
 .navbar a {
@@ -374,7 +368,8 @@ span {
         /* Vertically stack containers on tablet/mobile screens */
         justify-content: center;
         text-align: left;
-        padding: 8rem 3%;
+        /* Top padding must clear the fixed header so it doesn't cover the photo */
+        padding: 11rem 3% 8rem;
     }
 
     .home-content,

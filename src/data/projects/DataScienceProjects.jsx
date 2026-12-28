@@ -27,7 +27,7 @@ export const dataScienceProjects = [
     },
     {
         title: "Website blocker",
-        description: "The magic of this project lies on modifying the host file within your computer that manages how you access the web.The script is writing using Python",
+        description: "The magic of this project lies in modifying the hosts file within your computer that manages how you access the web. The script is written in Python",
         image: websiteBloker,
         code: "https://github.com/dmitruz/ML_python_projects/tree/main/website_blocker",
     },
@@ -39,7 +39,7 @@ export const dataScienceProjects = [
     },
     {
         title: "Age Calculator",
-        description: "This is a simple program for age calculation. It calculate your age from your Birth Day till now in days and in years.",
+        description: "This is a simple program for age calculation. It calculates your age from your Birth Day till now in days and in years.",
         image: ageCalculator,
         code: "https://github.com/dmitruz/ML_python_projects/tree/main/age_calculator",
     }

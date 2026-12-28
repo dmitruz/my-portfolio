@@ -14,13 +14,13 @@ export const BackendProjects = [
     },
     {
         title: "Clinic Management.",
-        description: "A secure, modular, and role-based REST API powering Clinic Management System.Built using Node.js, Express, Sequelize ORM, MySQL, Docker deployment",
+        description: "A secure, modular, and role-based REST API powering Clinic Management System. Built using Node.js, Express, Sequelize ORM, MySQL, Docker deployment",
         image: clinic,
         code: "https://github.com/dmitruz/clinic-management-backend",
     },
     {
         title: "Text Analyzer APP",
-        description: "Text Analysing app. Rate yout typing speed and calculates words and symbols. Using React and Flask",
+        description: "Text Analysing app. Rate your typing speed and calculates words and symbols. Using React and Flask",
         image: textAnalyzerImg,
         code: "https://github.com/dmitruz/text_analysis_app",
 
@@ -29,7 +29,7 @@ export const BackendProjects = [
         title: "College ERP",
         description: "A Django-based College ERP (Enterprise Resource Planning) system designed to manage academic and administrative operations through a RESTful API.",
         image: collegeImg,
-        code: "hhttps://github.com/dmitruz/college_erp",
+        code: "https://github.com/dmitruz/college_erp",
 
     },
 
